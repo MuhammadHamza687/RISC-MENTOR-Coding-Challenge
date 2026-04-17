@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riscv-instruction-explorer"
+version = "0.1.0"
+description = "RISC-V Mentorship Coding Challenge solution for parsing and cross-referencing ISA extensions."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Muhammad Hamza" }
+]
+
+[tool.setuptools]
+packages = ["riscv_instruction_explorer"]

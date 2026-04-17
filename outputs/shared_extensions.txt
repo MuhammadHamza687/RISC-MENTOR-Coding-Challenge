@@ -1,0 +1,76 @@
+A: (no shared instructions)
+C: D, F
+D: C, Zfa, Zfhmin
+F: C, Zfa
+H: Svinval
+I: (no shared instructions)
+M: (no shared instructions)
+Q: Zfa, Zfhmin
+S: (no shared instructions)
+Sdext: (no shared instructions)
+Smrnmi: (no shared instructions)
+Ssctr: (no shared instructions)
+Svinval: H
+System: (no shared instructions)
+U: (no shared instructions)
+V: (no shared instructions)
+Zabha: Zacas
+Zacas: Zabha
+Zalasr: (no shared instructions)
+Zawrs: (no shared instructions)
+Zba: (no shared instructions)
+Zbb: Zbkb, Zk, Zkn, Zks
+Zbc: Zbkc, Zk, Zkn, Zks
+Zbkb: Zbb, Zk, Zkn, Zks
+Zbkc: Zbc, Zk, Zkn, Zks
+Zbkx: Zk, Zkn, Zks
+Zbp: (no shared instructions)
+Zbs: (no shared instructions)
+Zcb: (no shared instructions)
+Zcmop: (no shared instructions)
+Zcmp: (no shared instructions)
+Zcmt: (no shared instructions)
+Zfa: D, F, Q, Zfh
+Zfbfmin: (no shared instructions)
+Zfh: Zfa
+Zfhmin: D, Q
+Zibi: (no shared instructions)
+Zicbo: (no shared instructions)
+Zicfiss: (no shared instructions)
+Zicond: (no shared instructions)
+Zicsr: (no shared instructions)
+Zifencei: (no shared instructions)
+Zimop: (no shared instructions)
+Zk: Zbb, Zbc, Zbkb, Zbkc, Zbkx, Zkn, Zknd, Zkne, Zknh, Zks
+Zkn: Zbb, Zbc, Zbkb, Zbkc, Zbkx, Zk, Zknd, Zkne, Zknh, Zks
+Zknd: Zk, Zkn, Zkne
+Zkne: Zk, Zkn, Zknd
+Zknh: Zk, Zkn
+Zkr: (no shared instructions)
+Zks: Zbb, Zbc, Zbkb, Zbkc, Zbkx, Zk, Zkn, Zksed, Zksh
+Zksed: Zks
+Zksh: Zks
+Zvabd: (no shared instructions)
+Zvbb: Zvkn, Zvks
+Zvbc: (no shared instructions)
+Zvfbdot32f: (no shared instructions)
+Zvfbfmin: (no shared instructions)
+Zvfbfwma: (no shared instructions)
+Zvfofp4min: (no shared instructions)
+Zvfofp8min: (no shared instructions)
+Zvfqbdot8f: (no shared instructions)
+Zvfqldot8f: (no shared instructions)
+Zvfwbdot16bf: (no shared instructions)
+Zvfwldot16bf: (no shared instructions)
+Zvkg: (no shared instructions)
+Zvkn: Zvbb, Zvkned, Zvknha, Zvknhb, Zvks
+Zvkned: Zvkn
+Zvknha: Zvkn, Zvknhb
+Zvknhb: Zvkn, Zvknha
+Zvks: Zvbb, Zvkn, Zvksed, Zvksh
+Zvksed: Zvks
+Zvksh: Zvks
+Zvqbdot8i: (no shared instructions)
+Zvqdotq: (no shared instructions)
+Zvqldot8i: (no shared instructions)
+Zvzip: (no shared instructions)

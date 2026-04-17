@@ -1,0 +1,208 @@
+﻿Tier 1 - Instruction Summary
+============================
+Extension Tag   | Instruction Count | Example
+----------------+-------------------+--------
+rv32_c          | 1                 | C_JAL
+rv32_c_f        | 4                 | C_FLW
+rv32_d_zfa      | 2                 | FMVH_X_D
+rv32_zk         | 10                | AES32DSI
+rv32_zkn        | 10                | AES32DSI
+rv32_zknd       | 2                 | AES32DSI
+rv32_zkne       | 2                 | AES32ESI
+rv32_zknh       | 6                 | SHA512SIG0H
+rv64_a          | 11                | AMOADD_D
+rv64_c          | 10                | C_ADDIW
+rv64_d          | 6                 | FCVT_D_L
+rv64_f          | 4                 | FCVT_LU_S
+rv64_h          | 3                 | HLV_D
+rv64_i          | 15                | ADDIW
+rv64_m          | 5                 | DIVUW
+rv64_q          | 4                 | FCVT_LU_Q
+rv64_q_zfa      | 2                 | FMVH_X_Q
+rv64_zacas      | 1                 | AMOCAS_Q
+rv64_zba        | 5                 | ADD_UW
+rv64_zbb        | 9                 | CLZW
+rv64_zbkb       | 5                 | PACKW
+rv64_zbp        | 5                 | GORCI
+rv64_zbs        | 4                 | BCLRI
+rv64_zcb        | 1                 | C_ZEXT_W
+rv64_zfh        | 4                 | FCVT_H_L
+rv64_zk         | 16                | AES64DS
+rv64_zkn        | 16                | AES64DS
+rv64_zknd       | 5                 | AES64DS
+rv64_zkne       | 4                 | AES64ES
+rv64_zknh       | 4                 | SHA512SIG0
+rv64_zkr        | 1                 | CSRRAND64
+rv64_zks        | 5                 | PACKW
+rv_a            | 11                | AMOADD_W
+rv_c            | 23                | C_ADD
+rv_c_d          | 4                 | C_FLD
+rv_d            | 26                | FADD_D
+rv_d_zfa        | 8                 | FCVTMOD_W_D
+rv_d_zfhmin     | 2                 | FCVT_D_H
+rv_f            | 26                | FADD_S
+rv_f_zfa        | 7                 | FLEQ_S
+rv_h            | 13                | HFENCE_GVMA
+rv_i            | 37                | ADD
+rv_m            | 8                 | DIV
+rv_q            | 30                | FADD_Q
+rv_q_zfa        | 7                 | FLEQ_Q
+rv_q_zfhmin     | 2                 | FCVT_H_Q
+rv_s            | 2                 | SFENCE_VMA
+rv_sdext        | 1                 | DRET
+rv_smrnmi       | 1                 | MNRET
+rv_ssctr        | 1                 | SCTRCLR
+rv_svinval      | 3                 | SFENCE_INVAL_IR
+rv_svinval_h    | 2                 | HINVAL_GVMA
+rv_system       | 2                 | MRET
+rv_u            | 1                 | URET
+rv_v            | 627               | VAADDU_VV
+rv_zabha        | 18                | AMOADD_B
+rv_zabha_zacas  | 2                 | AMOCAS_B
+rv_zacas        | 2                 | AMOCAS_D
+rv_zalasr       | 8                 | LB_AQ
+rv_zawrs        | 2                 | WRS_NTO
+rv_zba          | 3                 | SH1ADD
+rv_zbb          | 17                | ANDN
+rv_zbc          | 3                 | CLMUL
+rv_zbkb         | 7                 | ANDN
+rv_zbkc         | 2                 | CLMUL
+rv_zbkx         | 2                 | XPERM4
+rv_zbp          | 1                 | XPERM16
+rv_zbs          | 4                 | BCLR
+rv_zcb          | 11                | C_LBU
+rv_zcmop        | 1                 | C_MOP_N
+rv_zcmp         | 6                 | CM_MVA01S
+rv_zcmt         | 1                 | CM_JALT
+rv_zfbfmin      | 2                 | FCVT_BF16_S
+rv_zfh          | 22                | FADD_H
+rv_zfh_zfa      | 7                 | FLEQ_H
+rv_zfhmin       | 6                 | FCVT_H_S
+rv_zibi         | 2                 | BEQI
+rv_zicbo        | 4                 | CBO_CLEAN
+rv_zicfiss      | 2                 | SSAMOSWAP_D
+rv_zicond       | 2                 | CZERO_EQZ
+rv_zicsr        | 6                 | CSRRC
+rv_zifencei     | 1                 | FENCE_I
+rv_zimop        | 2                 | MOP_RR_N
+rv_zk           | 15                | ANDN
+rv_zkn          | 15                | ANDN
+rv_zknh         | 4                 | SHA256SIG0
+rv_zkr          | 1                 | CSRRAND
+rv_zks          | 15                | ANDN
+rv_zksed        | 2                 | SM4ED
+rv_zksh         | 2                 | SM3P0
+rv_zvabd        | 5                 | VABDU_VV
+rv_zvbb         | 16                | VANDN_VV
+rv_zvbc         | 4                 | VCLMULH_VV
+rv_zvfbdot32f   | 1                 | VFBDOT_VV
+rv_zvfbfmin     | 2                 | VFNCVTBF16_F_F_W
+rv_zvfbfwma     | 2                 | VFWMACCBF16_VF
+rv_zvfofp4min   | 1                 | VFEXT_VF2
+rv_zvfofp8min   | 3                 | VFNCVTBF16_SAT_F_F_W
+rv_zvfqbdot8f   | 2                 | VFQBDOT_ALT_VV
+rv_zvfqldot8f   | 2                 | VFQLDOT_ALT_VV
+rv_zvfwbdot16bf | 1                 | VFWBDOT_VV
+rv_zvfwldot16bf | 1                 | VFWLDOT_VV
+rv_zvkg         | 2                 | VGHSH_VV
+rv_zvkn         | 23                | VAESDF_VS
+rv_zvkned       | 11                | VAESDF_VS
+rv_zvknha       | 3                 | VSHA2CH_VV
+rv_zvknhb       | 3                 | VSHA2CH_VV
+rv_zvks         | 14                | VANDN_VV
+rv_zvksed       | 3                 | VSM4K_VI
+rv_zvksh        | 2                 | VSM3C_VI
+rv_zvqbdot8i    | 2                 | VQBDOTS_VV
+rv_zvqdotq      | 7                 | VQDOTSU_VV
+rv_zvqldot8i    | 2                 | VQLDOTS_VV
+rv_zvzip        | 5                 | VPAIRE_VV
+
+Instructions in multiple extensions: 73
+AES32DSI: rv32_zk, rv32_zkn, rv32_zknd
+AES32DSMI: rv32_zk, rv32_zkn, rv32_zknd
+AES32ESI: rv32_zk, rv32_zkn, rv32_zkne
+AES32ESMI: rv32_zk, rv32_zkn, rv32_zkne
+AES64DS: rv64_zk, rv64_zkn, rv64_zknd
+AES64DSM: rv64_zk, rv64_zkn, rv64_zknd
+AES64ES: rv64_zk, rv64_zkn, rv64_zkne
+AES64ESM: rv64_zk, rv64_zkn, rv64_zkne
+AES64IM: rv64_zk, rv64_zkn, rv64_zknd
+AES64KS1I: rv64_zk, rv64_zkn, rv64_zknd, rv64_zkne
+AES64KS2: rv64_zk, rv64_zkn, rv64_zknd, rv64_zkne
+ANDN: rv_zbb, rv_zbkb, rv_zk, rv_zkn, rv_zks
+CLMUL: rv_zbc, rv_zbkc, rv_zk, rv_zkn, rv_zks
+CLMULH: rv_zbc, rv_zbkc, rv_zk, rv_zkn, rv_zks
+ORN: rv_zbb, rv_zbkb, rv_zk, rv_zkn, rv_zks
+PACK: rv_zbkb, rv_zk, rv_zkn, rv_zks
+PACKH: rv_zbkb, rv_zk, rv_zkn, rv_zks
+PACKW: rv64_zbkb, rv64_zk, rv64_zkn, rv64_zks
+ROL: rv_zbb, rv_zbkb, rv_zk, rv_zkn, rv_zks
+ROLW: rv64_zbb, rv64_zbkb, rv64_zk, rv64_zkn, rv64_zks
+ROR: rv_zbb, rv_zbkb, rv_zk, rv_zkn, rv_zks
+RORI: rv64_zbb, rv64_zbkb, rv64_zk, rv64_zkn, rv64_zks
+RORIW: rv64_zbb, rv64_zbkb, rv64_zk, rv64_zkn, rv64_zks
+RORW: rv64_zbb, rv64_zbkb, rv64_zk, rv64_zkn, rv64_zks
+SHA256SIG0: rv_zk, rv_zkn, rv_zknh
+SHA256SIG1: rv_zk, rv_zkn, rv_zknh
+SHA256SUM0: rv_zk, rv_zkn, rv_zknh
+SHA256SUM1: rv_zk, rv_zkn, rv_zknh
+SHA512SIG0: rv64_zk, rv64_zkn, rv64_zknh
+SHA512SIG0H: rv32_zk, rv32_zkn, rv32_zknh
+SHA512SIG0L: rv32_zk, rv32_zkn, rv32_zknh
+SHA512SIG1: rv64_zk, rv64_zkn, rv64_zknh
+SHA512SIG1H: rv32_zk, rv32_zkn, rv32_zknh
+SHA512SIG1L: rv32_zk, rv32_zkn, rv32_zknh
+SHA512SUM0: rv64_zk, rv64_zkn, rv64_zknh
+SHA512SUM0R: rv32_zk, rv32_zkn, rv32_zknh
+SHA512SUM1: rv64_zk, rv64_zkn, rv64_zknh
+SHA512SUM1R: rv32_zk, rv32_zkn, rv32_zknh
+SM3P0: rv_zks, rv_zksh
+SM3P1: rv_zks, rv_zksh
+SM4ED: rv_zks, rv_zksed
+SM4KS: rv_zks, rv_zksed
+VAESDF_VS: rv_zvkn, rv_zvkned
+VAESDF_VV: rv_zvkn, rv_zvkned
+VAESDM_VS: rv_zvkn, rv_zvkned
+VAESDM_VV: rv_zvkn, rv_zvkned
+VAESEF_VS: rv_zvkn, rv_zvkned
+VAESEF_VV: rv_zvkn, rv_zvkned
+VAESEM_VS: rv_zvkn, rv_zvkned
+VAESEM_VV: rv_zvkn, rv_zvkned
+VAESKF1_VI: rv_zvkn, rv_zvkned
+VAESKF2_VI: rv_zvkn, rv_zvkned
+VAESZ_VS: rv_zvkn, rv_zvkned
+VANDN_VV: rv_zvbb, rv_zvkn, rv_zvks
+VANDN_VX: rv_zvbb, rv_zvkn, rv_zvks
+VBREV8_V: rv_zvbb, rv_zvkn, rv_zvks
+VREV8_V: rv_zvbb, rv_zvkn, rv_zvks
+VROL_VV: rv_zvbb, rv_zvkn, rv_zvks
+VROL_VX: rv_zvbb, rv_zvkn, rv_zvks
+VROR_VI: rv_zvbb, rv_zvkn, rv_zvks
+VROR_VV: rv_zvbb, rv_zvkn, rv_zvks
+VROR_VX: rv_zvbb, rv_zvkn, rv_zvks
+VSHA2CH_VV: rv_zvkn, rv_zvknha, rv_zvknhb
+VSHA2CL_VV: rv_zvkn, rv_zvknha, rv_zvknhb
+VSHA2MS_VV: rv_zvkn, rv_zvknha, rv_zvknhb
+VSM3C_VI: rv_zvks, rv_zvksh
+VSM3ME_VV: rv_zvks, rv_zvksh
+VSM4K_VI: rv_zvks, rv_zvksed
+VSM4R_VS: rv_zvks, rv_zvksed
+VSM4R_VV: rv_zvks, rv_zvksed
+XNOR: rv_zbb, rv_zbkb, rv_zk, rv_zkn, rv_zks
+XPERM4: rv_zbkx, rv_zk, rv_zkn, rv_zks
+XPERM8: rv_zbkx, rv_zk, rv_zkn, rv_zks
+
+Tier 2 - ISA Manual Cross Reference
+===================================
+56 matched, 20 in JSON only, 103 in manual only
+
+Extensions present in instr_dict.json but not mentioned in the ISA manual:
+S, Sdext, Ssctr, System, U, Zbp, Zibi, Zicbo, Zvabd, Zvfbdot32f, Zvfofp4min, Zvfofp8min, Zvfqbdot8f, Zvfqldot8f, Zvfwbdot16bf, Zvfwldot16bf, Zvqbdot8i, Zvqdotq, Zvqldot8i, Zvzip
+
+Extensions mentioned in the ISA manual but not present in instr_dict.json:
+B, G, N, P, Sdtrig, Shcounterenw, Shgatpa, Shlcofideleg, Shmno, Shtvala, Shvsatpa, Shvstvala, Shvstvecd, Smcdeleg, Smcntrpmf, Smctr, Smdbltrp, Smepmp, Smmpm, Smnpm, Smpqr, Smstateen, Ssaia, Ssccfg, Ssccptr, Sscofpmf, Sscounterenw, Sscsrind, Ssdbltrap, Ssdbltrp, Ssghi, Ssnpm, Ssqosid, Ssstateen, Ssstrict, Sstc, Sstvala, Sstvecd, Ssu64xl, Sudef, Sv32, Sv39, Sv48, Sv59, Svade, Svadu, Svbare, Svjkl, Svnapot, Svpbmt, Svrsw60t59b, Svvptc, X, Xhwacha, Xstu, Za128rs, Za64rs, Zaamo, Zabc, Zalrsc, Zam, Zama16b, Zca, Zcd, Zce, Zcf, Zclsd, Zdinx, Zfinx, Zhinx, Zhinxmin, Zic64b, Zicbom, Zicbop, Zicboz, Ziccamoa, Ziccamoc, Ziccif, Zicclsm, Ziccrse, Zicfilp, Zicntr, Zihintntl, Zihintpause, Zihpm, Zilsd, Zkt, Zmmul, Ztso, Zve32f, Zve32x, Zve64d, Zve64f, Zve64x, Zvfh, Zvfhmin, Zvkb, Zvknc, Zvkng, Zvksc, Zvksg, Zvkt, Zvl32b
+
+Generated files:
+- report: E:\course notes\comsats-room-finder\challenge\outputs\report.txt
+- graph_text: E:\course notes\comsats-room-finder\challenge\outputs\shared_extensions.txt
+- graph_dot: E:\course notes\comsats-room-finder\challenge\outputs\shared_extensions.dot
